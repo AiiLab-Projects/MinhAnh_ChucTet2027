@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Bé trai múa lân và bé gái chúc Tết">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffd3a8"/>
+      <stop offset="1" stop-color="#efa982"/>
+    </linearGradient>
+    <linearGradient id="redAo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f04c3d"/>
+      <stop offset="1" stop-color="#bd1e2c"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="450" cy="486" rx="390" ry="24" fill="#9a5d3f" opacity=".14"/>
+
+  <!-- lion head -->
+  <g transform="translate(170 95)">
+    <ellipse cx="0" cy="214" rx="145" ry="34" fill="#7a4334" opacity=".12"/>
+    <path d="M-98 116 Q-118 74-76 54 Q-34 28 0 32 Q35 28 76 54 Q118 74 98 116Z" fill="#d52b32"/>
+    <circle cx="-78" cy="55" r="43" fill="#e63d35"/>
+    <circle cx="78" cy="55" r="43" fill="#e63d35"/>
+    <circle cx="-78" cy="55" r="25" fill="#fff1d2"/>
+    <circle cx="78" cy="55" r="25" fill="#fff1d2"/>
+
+    <path d="M-112 118 Q-126 75-82 58 Q-42 10 0 18 Q42 10 82 58 Q126 75 112 118 Q126 172 91 214 Q0 248-91 214 Q-126 172-112 118Z" fill="#e94437" stroke="#a91d27" stroke-width="7"/>
+    <path d="M-91 91 Q-68 48-29 57 Q-6 67 0 90 Q6 67 29 57 Q68 48 91 91 Q58 69 0 76 Q-58 69-91 91Z" fill="#fff3d6" stroke="#bf242c" stroke-width="6"/>
+    <ellipse cx="-45" cy="113" rx="31" ry="39" fill="#fff" stroke="#642c2b" stroke-width="8"/>
+    <ellipse cx="45" cy="113" rx="31" ry="39" fill="#fff" stroke="#642c2b" stroke-width="8"/>
+    <circle cx="-37" cy="116" r="15" fill="#4a2a28"/>
+    <circle cx="37" cy="116" r="15" fill="#4a2a28"/>
+    <circle cx="-42" cy="110" r="5" fill="#fff"/>
+    <circle cx="32" cy="110" r="5" fill="#fff"/>
+    <path d="M-72 135 Q0 103 72 135 Q82 189 0 215 Q-82 189-72 135Z" fill="#fff9df" stroke="#ae2029" stroke-width="8"/>
+    <ellipse cx="0" cy="158" rx="55" ry="39" fill="#f49a4d" stroke="#be2930" stroke-width="7"/>
+    <circle cx="-30" cy="154" r="11" fill="#f3a45a"/>
+    <circle cx="30" cy="154" r="11" fill="#f3a45a"/>
+    <circle cx="0" cy="190" r="28" fill="#bd1f2a"/>
+    <path d="M-18 190 Q0 205 18 190" fill="#f36b55"/>
+    <circle cx="-103" cy="142" r="29" fill="#fff1d0" stroke="#a91d27" stroke-width="7"/>
+    <circle cx="103" cy="142" r="29" fill="#fff1d0" stroke="#a91d27" stroke-width="7"/>
+
+    <path d="M-24 18 Q-18-8 0-24 Q18-8 24 18Z" fill="#f6bf43" stroke="#a31e27" stroke-width="5"/>
+    <rect x="-31" y="-38" width="62" height="28" rx="12" fill="#e83c33" stroke="#9a1b25" stroke-width="5"/>
+  </g>
+
+  <!-- boy -->
+  <g transform="translate(235 260)">
+    <ellipse cx="0" cy="225" rx="112" ry="28" fill="#7a4334" opacity=".12"/>
+    <circle cx="-12" cy="62" r="68" fill="url(#skin)" stroke="#d8a16e" stroke-width="4"/>
+    <path d="M-78 48 Q-70-8-18-18 Q42-22 58 29 Q20 3-78 48Z" fill="#202a2f"/>
+    <path d="M-71 38 Q-59-32 10-31 Q64-20 66 28 Q32 7-71 38Z" fill="#e24a3e"/>
+    <path d="M-64 44 Q-34 26-12 30 Q11 28 49 48" fill="none" stroke="#9d2428" stroke-width="8"/>
+    <circle cx="-37" cy="67" r="5" fill="#4a2c28"/>
+    <circle cx="16" cy="67" r="5" fill="#4a2c28"/>
+    <path d="M-24 94 Q-8 110 12 92" fill="none" stroke="#9d3e39" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="-53" cy="82" rx="12" ry="7" fill="#ef9a83" opacity=".7"/>
+    <ellipse cx="31" cy="82" rx="12" ry="7" fill="#ef9a83" opacity=".7"/>
+
+    <path d="M-66 126 Q-7 103 58 129 Q88 162 96 224 H-95 Q-88 161-66 126Z" fill="url(#redAo)" stroke="#9d1e29" stroke-width="5"/>
+    <path d="M-28 137 Q-10 151 7 137" fill="none" stroke="#f4bd3e" stroke-width="7"/>
+    <circle cx="-15" cy="176" r="10" fill="#ffd45a"/>
+    <circle cx="-15" cy="176" r="4" fill="#a9212a"/>
+
+    <!-- holding luck scroll -->
+    <g transform="translate(-92 158) rotate(-18)">
+      <rect x="-5" y="-38" width="108" height="104" rx="6" fill="#f6dc9b" stroke="#cc3a34" stroke-width="8"/>
+      <rect x="-12" y="-46" width="122" height="18" rx="8" fill="#b91f2b"/>
+      <rect x="-12" y="76" width="122" height="18" rx="8" fill="#b91f2b"/>
+      <circle cx="50" cy="-15" r="8" fill="#a91c28"/>
+      <circle cx="50" cy="56" r="8" fill="#a91c28"/>
+    </g>
+
+    <path d="M-67 128 Q-122 146-126 192" fill="none" stroke="url(#skin)" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="-126" cy="194" r="16" fill="#f3be94"/>
+  </g>
+
+  <!-- girl -->
+  <g transform="translate(705 278)">
+    <ellipse cx="0" cy="204" rx="112" ry="28" fill="#7a4334" opacity=".12"/>
+    <circle cx="0" cy="44" r="68" fill="url(#skin)" stroke="#d79e70" stroke-width="4"/>
+    <path d="M-67 35 Q-69-32-4-46 Q73-41 68 33 Q33 4-67 35Z" fill="#4b302d"/>
+    <path d="M-73 32 Q-68-48-4-61 Q63-52 74 25 Q45 10-73 32Z" fill="none" stroke="#332421" stroke-width="18"/>
+    <path d="M-34 37 Q-10 22 10 38" fill="none" stroke="#332421" stroke-width="7"/>
+    <circle cx="-24" cy="50" r="5" fill="#4a2c28"/>
+    <circle cx="26" cy="50" r="5" fill="#4a2c28"/>
+    <path d="M-15 78 Q0 94 17 76" fill="none" stroke="#9d3e39" stroke-width="7" stroke-linecap="round"/>
+
+    <g transform="translate(38 -8)">
+      <circle cx="0" cy="0" r="24" fill="#f6c344"/>
+      <circle cx="-20" cy="-9" r="20" fill="#ef9ab2"/>
+      <circle cx="20" cy="-9" r="20" fill="#ef9ab2"/>
+      <circle cx="-12" cy="19" r="20" fill="#ef9ab2"/>
+      <circle cx="15" cy="18" r="20" fill="#ef9ab2"/>
+      <circle cx="0" cy="0" r="9" fill="#f7dd75"/>
+    </g>
+
+    <path d="M-68 106 Q0 84 68 106 Q92 155 82 204 H-82 Q-92 155-68 106Z" fill="#df4b4b" stroke="#a81e29" stroke-width="5"/>
+    <path d="M-38 112 Q0 132 38 112" fill="none" stroke="#ffd765" stroke-width="8"/>
+
+    <!-- flower bouquet -->
+    <g transform="translate(-20 112)">
+      <path d="M-20 56 Q-5 10 18-12" fill="none" stroke="#4c9a67" stroke-width="9"/>
+      <path d="M2 56 Q14 15 39-18" fill="none" stroke="#4c9a67" stroke-width="9"/>
+      <circle cx="18" cy="-22" r="25" fill="#efb64b"/>
+      <circle cx="44" cy="-26" r="24" fill="#f0a4b7"/>
+      <circle cx="-2" cy="-28" r="23" fill="#f7cd50"/>
+      <circle cx="5" cy="-25" r="7" fill="#a85234"/>
+      <circle cx="42" cy="-28" r="7" fill="#a85234"/>
+    </g>
+  </g>
+
+  <!-- gifts -->
+  <g transform="translate(35 430)">
+    <rect x="0" y="0" width="210" height="75" rx="8" fill="#55a17a" stroke="#2d7657" stroke-width="7"/>
+    <rect x="82" y="-10" width="32" height="95" fill="#f1ce62"/>
+    <path d="M105-10 Q82-30 61-12 Q85 0 105-10Z" fill="#d9a83a"/>
+  </g>
+  <g transform="translate(260 448)">
+    <rect x="0" y="0" width="170" height="58" rx="8" fill="#d8483c" stroke="#9d2228" stroke-width="7"/>
+    <rect x="66" y="-10" width="28" height="78" fill="#f2c64f"/>
+  </g>
+
+  <!-- right flower branch -->
+  <g transform="translate(790 42)" stroke="#8f5a32" fill="#f0ad22" stroke-width="5">
+    <path d="M30 40 Q30 180 115 195" fill="none"/>
+    <circle cx="42" cy="55" r="27" fill="#f2bd34" stroke="none"/>
+    <circle cx="68" cy="72" r="23" fill="#f1b02c" stroke="none"/>
+  </g>
+</svg>

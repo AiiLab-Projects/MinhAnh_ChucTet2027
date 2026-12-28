@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#be1e2d">
+  <title>Chúc Mừng Năm Mới - Gia Đình Yêu Thương</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <canvas id="petalCanvas" aria-hidden="true"></canvas>
+
+  <main class="tet-page">
+    <section class="poster">
+      <div class="corner flower-left" aria-hidden="true">
+        <span class="branch-line"></span>
+        <i class="flower f1"></i><i class="flower f2"></i><i class="flower f3"></i>
+      </div>
+      <div class="corner flower-right" aria-hidden="true">
+        <span class="branch-line"></span>
+        <i class="flower f1"></i><i class="flower f2"></i><i class="flower f3"></i>
+      </div>
+
+      <div class="lantern lantern-left" aria-hidden="true"></div>
+      <div class="lantern lantern-right" aria-hidden="true"></div>
+
+      <div class="poster-main">
+        <div class="lion-scene" aria-hidden="true">
+          <img src="family.svg" alt="">
+        </div>
+
+        <div class="greeting">
+          <h1>Chúc Mừng<br>Năm Mới!</h1>
+          <p id="wishText">
+            Chúc gia đình mình<br>
+            một năm mới <strong>vui vẻ, mạnh khỏe,<br>
+            hạnh phúc và thành công!</strong>
+          </p>
+          <div class="scroll">Vạn Sự Như Ý! <span>♥</span></div>
+          <button id="wishButton" type="button" aria-label="Đổi lời chúc">
+            Nhận lời chúc mới
+          </button>
+        </div>
+      </div>
+
+      <div class="firework firework-left" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="firework firework-right" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
